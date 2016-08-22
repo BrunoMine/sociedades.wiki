@@ -3,7 +3,7 @@
 - v0.9-beta
 - [ ] Criar bau de casa dos sunos para as casas da vila
 - [ ] Criar uma tabela global de vilas com o memor para salvar dados das vilas dos sunos
-- [ ] Criar uma história mais detalhada para os sunos definindo características das estruturas da vila deles
+- [ ] Criar uma história mais detalhada para os sunos definindo características das estruturas da vila deles (os detalhes da historia devem ficar aqui na wiki do projeto)
 - [ ] Criar estruturas melhoradas para os sunos
-- [ ] Arrumar documentação sobre os sunos aqui na wiki e linkar no README dos sunos
+- [ ] Arrumar documentação sobre os sunos aqui na wiki e deixar o README dele com uma breve descrição deixando o link para mais detalhamento na wiki
 - v1.0
