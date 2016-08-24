@@ -7,5 +7,5 @@
 - [X] Criar uma história mais detalhada para os sunos definindo características das estruturas da vila deles (os detalhes da historia devem ficar aqui na wiki do projeto)
 - [X] Criar estruturas melhoradas para os sunos
 - [X] Criar um sistema de documentação de estruturas (criador, licença, caracteristicas de nodes que tem para melhor controle de versões)
-- [ ] Arrumar documentação sobre os sunos aqui na wiki e deixar o README dele com uma breve descrição deixando o link para mais detalhamento na wiki
+- [X] Arrumar documentação sobre os sunos aqui na wiki e deixar o README dele com uma breve descrição deixando o link para mais detalhamento na wiki
 - v1.0
