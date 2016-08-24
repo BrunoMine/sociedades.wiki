@@ -1,4 +1,8 @@
-#Objetivos do projeto:
+# Erros conhecidos
+
+- Vilas aparecem de maneira descontrolada
+
+# Objetivos do projeto:
 
 - v0.9-beta
 - [X] Trocar montagem de estruturas de minetest.set_node para minetest.place_schematic conforme [citado no fórum](https://forum.minetest.net/viewtopic.php?f=9&t=15382#p230675)
