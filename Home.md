@@ -15,3 +15,4 @@
 
 - v1.0
 - [ ] Ajustar parâmetros de surgimento de vilas
+- [ ] Criar mod aleatório da vila dos sunos (mortal comum)
