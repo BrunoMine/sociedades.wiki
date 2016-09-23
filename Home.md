@@ -14,5 +14,5 @@
 - [X] Arrumar documentação sobre os sunos aqui na wiki e deixar o README dele com uma breve descrição deixando o link para mais detalhamento na wiki
 
 - v1.0
-- [ ] Ajustar parâmetros de surgimento de vilas
-- [ ] Criar mod aleatório da vila dos sunos (mortal comum)
+- [X] Ajustar parâmetros de surgimento de vilas
+- [X] Criar mob aleatório da vila dos sunos (mortal comum)
