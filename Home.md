@@ -16,3 +16,9 @@
 - v1.0
 - [X] Ajustar parâmetros de surgimento de vilas
 - [X] Criar mob aleatório da vila dos sunos (mortal comum)
+- [X] Criar node de fundamento para as estruturas
+- [ ] Criar sistema de montagem de estrutura atraves dos fundamentos
+- [ ] Criar edificio prefeitura (ou algo do tipo) para ser criado de alguma forma pelo jogador 
+- [ ] Possibilitar jogador criar uma prefeitura (ou algo do tipo) através de um fundamento ganho com os sunos (o jogador que cria a prefeitura já define um nome para a vila no mesmo instante)
+- [ ] Adicionar controle de pontos de popularidade da vila através da prefeitura
+- v1.1
