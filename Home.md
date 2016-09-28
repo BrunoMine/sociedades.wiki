@@ -17,8 +17,10 @@
 - [X] Ajustar parâmetros de surgimento de vilas
 - [X] Criar mob aleatório da vila dos sunos (mortal comum)
 - [X] Criar node de fundamento para as estruturas
-- [ ] Criar sistema de montagem de estrutura atraves dos fundamentos
-- [ ] Criar edificio prefeitura (ou algo do tipo) para ser criado de alguma forma pelo jogador 
-- [ ] Possibilitar jogador criar uma prefeitura (ou algo do tipo) através de um fundamento ganho com os sunos (o jogador que cria a prefeitura já define um nome para a vila no mesmo instante)
+- [X] Criar sistema de montagem de estrutura atraves dos fundamentos
+- [X] Criar edifício Casa Comunal para ser criado de alguma forma pelo jogador 
+- [X] Possibilitar jogador criar uma Casa Comunal através de um fundamento ganho com os sunos (o jogador que cria a Casa Comunal já define um nome para a vila no mesmo instante)
 - [ ] Adicionar controle de pontos de popularidade da vila através da prefeitura
+- [ ] Permitir jogador trocar fundamentos de estruturas para avila atraves da Casa Comunal (com um menu de estruturas que dependem de vários fatores para serem usadas entre eles: popularidade, população da vila e itens do jogador)
+- [ ] Permitir internacionalização com Intllib 
 - v1.1
