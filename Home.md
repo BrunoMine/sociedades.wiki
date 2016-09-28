@@ -21,6 +21,7 @@
 - [X] Criar edifício Casa Comunal para ser criado de alguma forma pelo jogador 
 - [X] Possibilitar jogador criar uma Casa Comunal através de um fundamento ganho com os sunos (o jogador que cria a Casa Comunal já define um nome para a vila no mesmo instante)
 - [ ] Adicionar controle de pontos de popularidade da vila através da prefeitura
-- [ ] Permitir jogador trocar fundamentos de estruturas para avila atraves da Casa Comunal (com um menu de estruturas que dependem de vários fatores para serem usadas entre eles: popularidade, população da vila e itens do jogador)
+- [ ] Permitir jogador conseguir fundamentos de estruturas para a vila através da Casa Comunal (com um menu de estruturas que dependem de vários fatores para serem usadas entre eles: popularidade, população da vila e itens do jogador)
+- [ ] Vilas com população 0 ficam abandonadas e todos os fundamentos são removidos
 - [ ] Permitir internacionalização com Intllib 
 - v1.1
