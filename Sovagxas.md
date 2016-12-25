@@ -1,0 +1,2 @@
+## Descrição
+Os Sovagxas (so esperanto, "selvagens") são habitantes das selvas que, apesar do nome, vivem em pequenos grupos sociáveis. Gostam de levar uma vida o mais próximo da natureza possível, com sua filosofia simplista, não são dos mais inteligentes.
