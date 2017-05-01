@@ -10,8 +10,20 @@ As casas de uma vila definem a quantidade de habitantes, que por sua vez, permit
 ## Casa Comunal
 Os povos Sunos precisam de uma Casa Comunal para estabelecer uma vila e realizar diversas outras tarefas. A Casa Comunal é a principal estrutura de uma vila. Nela é possível contribuir para aumentar a vila com novas estruturas. 
 A Casa Comunal evolui de acordo com o número de habitantes da vila:
-Nível 1 - -
-Nível 2 - 20 
+* Nível 1 - 0
+* Nível 2 - 20 
 
-## Lojas
-Você pode trocar itens básicos nas lojas dos sunos.
+## Feirinha
+Na feirinha você pode trocar alguns itens básicos.
+
+## Empório
+No empório você pode comprar alguns itens especiais exclusivos dos Sunos. 
+O Empório evolui conforme o número de habitantes da vila:
+* Nível 1 - 15
+* Nível 2 - 30
+
+## Taverna
+Na taverna você pode comprar alguns alimentos exclusivos dos Sunos.
+A Taverna evolui conforme o número de habitantes da vila:
+* Nível 1 - 15
+* Nível 2 - 35
