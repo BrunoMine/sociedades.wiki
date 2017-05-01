@@ -2,7 +2,7 @@
 Os sunos (do esperanto, "sol") são povoados humildes que vivem em planícies. Não possuem muita habilidade técnica e por isso só utilizam materiais simples de encontrar (Madeira, pedra, palha e etc). Suas construções em geral possuem materiais predominantemente de madeira comum, palha e muitas janelas de vidro para que a luz do sol entre no interior. Recipientes, estantes, flores e fornos são muito comuns de serem encontrados nas casas e outras construções dos Sunos.
 
 ## Vilas
-As vilas dos Sunos são agrupamentos sociáveis onde jogadores podem conviver em harmonia e cooperação com os moradores. Desde que não mexam em suas casas. O limite de moradores para uma vila é de 60 habitantes.
+As vilas dos Sunos são agrupamentos sociáveis onde jogadores podem conviver em harmonia e cooperação com os moradores. Desde que não mexam em suas casas. O limite de moradores para uma vila é de 40 habitantes.
 
 ## Casas
 As casas de uma vila definem a quantidade de habitantes, que por sua vez, permitem a criação de outras estruturas dos Sunos. Quando uma casa é, mesmo que parcialmente, destruída acaba sendo abandonada.
