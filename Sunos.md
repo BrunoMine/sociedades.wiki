@@ -27,3 +27,6 @@ Na taverna você pode comprar alguns alimentos exclusivos dos Sunos.
 A Taverna evolui conforme o número de habitantes da vila:
 * Nível 1 - 15
 * Nível 2 - 35
+
+## Diagrama esquematico de funcionamento
+![Diagram de funcionamento](https://github.com/BrunoMine/sociedades/blob/master/sunos/diagrama-sunos.png)
